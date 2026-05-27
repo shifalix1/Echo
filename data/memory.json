@@ -1,0 +1,18 @@
+[
+  {
+    "role": "user",
+    "content": "hi"
+  },
+  {
+    "role": "assistant",
+    "content": "haan mumma 🙋‍♀️"
+  },
+  {
+    "role": "user",
+    "content": "lunch me kya banau?"
+  },
+  {
+    "role": "assistant",
+    "content": "kuch bhi banalo mumma, mujhe to sab pasand hai 😊"
+  }
+]

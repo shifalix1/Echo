@@ -1,3 +1,4 @@
+require("dotenv").config();
 const { Client, LocalAuth } = require("whatsapp-web.js");
 const qrcode = require("qrcode-terminal");
 
@@ -7,10 +8,6 @@ const client = new Client({
     headless: true,
     args: ["--no-sandbox", "--disable-setuid-sandbox"],
   },
-});
-
-client.on("message", async (msg) => {
-  console.log(`from: ${msg.from} | author: ${msg.author}`);
 });
 
 client.on("qr", (qr) => {
@@ -23,7 +20,8 @@ client.on("ready", () => {
 });
 
 client.on("message", async (msg) => {
-  console.log(`Message from ${msg.from}: ${msg.body}`);
+  if (msg.from !== process.env.MOM_NUMBER) return;
+  console.log(`Mumma said: ${msg.body}`);
 });
 
 client.initialize();
