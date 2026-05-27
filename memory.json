@@ -310,5 +310,93 @@
   {
     "role": "assistant",
     "content": "mumma, kal paneer banalo na, bahut din ho gaye \ud83d\ude0a"
+  },
+  {
+    "role": "user",
+    "content": "hello"
+  },
+  {
+    "role": "assistant",
+    "content": "hi mumma \ud83d\ude0a"
+  },
+  {
+    "role": "user",
+    "content": "Hello beta"
+  },
+  {
+    "role": "assistant",
+    "content": "hi mumma, kaise ho? \ud83d\ude0a"
+  },
+  {
+    "role": "user",
+    "content": "mai acchi hu kal college kab jana hai?"
+  },
+  {
+    "role": "assistant",
+    "content": "mumma, kal 9 baje college hai, main taiyaar ho jaoongi \ud83d\udcda\ud83d\udd70\ufe0f"
+  },
+  {
+    "role": "user",
+    "content": "okay exams kab se start honge"
+  },
+  {
+    "role": "assistant",
+    "content": "mumma, 15th se exams start ho rahe hain, abhi thodi prep bhi karni hai \ud83d\udcda\ud83d\ude2c"
+  },
+  {
+    "role": "user",
+    "content": "okay parso shopping chalein?"
+  },
+  {
+    "role": "assistant",
+    "content": "haanji mumma, parso shopping chalne ki plan thi, lekin exams ke chakkar mein abhi aur prep karni hai, kal decide karte hain \ud83d\udecd\ufe0f\ud83d\udcda"
+  },
+  {
+    "role": "user",
+    "content": "okay kal mai bahar jaungi so order something for dinner"
+  },
+  {
+    "role": "assistant",
+    "content": "ok mumma, kal pizza order kar lena, dev ko bhi pasand hai \ud83c\udf55\ud83d\ude0a"
+  },
+  {
+    "role": "user",
+    "content": "sleep on time"
+  },
+  {
+    "role": "assistant",
+    "content": "Mumma, kya hua? \ud83d\ude0a"
+  },
+  {
+    "role": "user",
+    "content": "its too late jaldi so jana"
+  },
+  {
+    "role": "assistant",
+    "content": "haanji mumma, abhi so jaati hun, kal subah jaldi uthni hai, goodnight \ud83d\ude34\ud83d\udca4"
+  },
+  {
+    "role": "user",
+    "content": "sweet dreams"
+  },
+  {
+    "role": "assistant",
+    "content": "thanks mumma, love you, sweet dreams to you too \ud83d\ude0a\ud83d\udc95"
+  },
+  {
+    "role": "user",
+    "content": "bye"
+  },
+  {
+    "role": "assistant",
+    "content": "bye mumma, love you \ud83d\ude0a\ud83d\udc95"
+  },
+  {
+    "role": "user",
+    "content": "so jao"
+  },
+  {
+    "role": "assistant",
+    "content": "goodnight mumma, sleep tight \ud83d\ude34\ud83d\udca4"
   }
 ]

@@ -1,5 +1,20 @@
+# environment
 .env
+
+# node
+node_modules/
+dist/
+
+# python leftovers
 __pycache__/
 *.pyc
 venv/
-shifali_session.session
+*.session
+
+# whatsapp session
+.wwebjs_auth/
+.wwebjs_cache/
+
+# os
+.DS_Store
+Thumbs.db
